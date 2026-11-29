@@ -66,8 +66,6 @@
 
 <sub>Selected projects · My journey · Things I've built</sub>
 
-<br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=aafreenm7&icon=0&color=9A514F" alt="Profile views"/>
 
 </div>
