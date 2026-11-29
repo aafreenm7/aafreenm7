@@ -59,11 +59,10 @@
 <br/>
 
 <a href="https://aafreenm7.github.io/portfolio/">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-8D4B50?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio"/>
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-8D4B50?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio website"/>
 </a>
 
-<br/><br/>
-
+<br/>
 <sub>Selected projects · My journey · Things I've built</sub>
 
 <img src="https://komarev.com/ghpvc/?username=aafreenm7&icon=0&color=9A514F" alt="Profile views"/>
