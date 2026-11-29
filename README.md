@@ -46,11 +46,7 @@ I'm a Computer Engineering student interested in building software that solves p
 
 <div align="center">
 
-<a href="https://aafreenm7.github.io/portfolio/">
-  <img src="assets/portfolio-welcome.svg" width="100%" alt="Visit my portfolio website"/>
-</a>
-
-<h2>✦ A Little More About My Work</h2>
+<h2>✦ A Little More About My Work ✦</h2>
 
 <h3><i>Ideas are nice. Building them is better.</i></h3>
 
@@ -63,16 +59,12 @@ I'm a Computer Engineering student interested in building software that solves p
 <br/>
 
 <a href="https://aafreenm7.github.io/portfolio/">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-8D4B50?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio"/>
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-8D4B50?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio website"/>
 </a>
-
-<br/><br/>
-
+<br/>
 <sub>Selected projects · My journey · Things I've built</sub>
 
 <br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=aafreenm7&icon=0&color=9A514F" alt="Profile views"/>
 
 </div>
 
