@@ -59,12 +59,12 @@ I'm a Computer Engineering student interested in building software that solves p
 <br/>
 
 <a href="https://aafreenm7.github.io/portfolio/">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-8D4B50?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio website"/>
+  <img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO%20WEBSITE-8D4B50?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio website"/>
 </a>
-<br/>
-<sub>Selected projects · My journey · Things I've built</sub>
 
 <br/><br/>
+
+<sub>Selected projects · My journey · Things I've built</sub>
 
 </div>
 
