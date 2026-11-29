@@ -44,6 +44,7 @@
 
 
 ## 🌐 Connect with Me
+<div align="center">
 
 <h2>✦ A Little More About My Work</h2>
 
