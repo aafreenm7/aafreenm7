@@ -63,14 +63,11 @@
 
         <br/>
 
-        <h2>Hello, visitor! 👋</h2>
+        <h2>Hey! Thanks for stopping by.</h2>
 
-        <h3>Would you like to visit my portfolio website?</h3>
+        <h3>Want to see what I've been working on?</h3>
 
-        <p>
-          Explore my projects, technical journey, achievements
-          and the things I'm building.
-        </p>
+        <p>Take a look at my projects and a little more about what I do.</p>
 
         <br/>
 
